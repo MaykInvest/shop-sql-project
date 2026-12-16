@@ -1,0 +1,32 @@
+# --- Secrets (never commit) ---
+.env
+.env.*
+!.env.example
+
+# --- DBeaver workspace (holds connection settings) ---
+.dbeaver/
+*.dbeaver-data-sources.xml
+
+# --- Database dumps, backups and local database files ---
+*.dump
+*.bak
+*.backup
+*.sqlite
+*.sqlite3
+*.db
+
+# --- Logs ---
+*.log
+
+# --- Python (in case you add scripts later) ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# --- Editor and system files ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
